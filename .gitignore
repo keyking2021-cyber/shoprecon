@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*_recalc_verify.xlsx
+~$*.xlsx
+.env
+.venv/
+客户数据/
+customer-data/
+演示对账报告.xlsx
+examples/**/*.xlsx
